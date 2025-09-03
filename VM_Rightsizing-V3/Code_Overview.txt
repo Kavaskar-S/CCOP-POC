@@ -1,0 +1,17 @@
+How the workflow runs (end-to-end)
+
+You run the app (typically python main.py or python agent.py ...args).
+
+The orchestrator (agent.py) gathers the target VMs (optionally filtered by subscription/resource group).
+
+For each VM:
+
+It fetches metrics from Azure Monitor (azure_monitor_data.py).
+
+It analyzes utilization (vm_analyzer.py).
+
+It generates a resize recommendation (recommender.py).
+
+It asks for your approval (feedback_handler.py).
+
+If approved, it resizes the VM (azure_vm_resizer.py).

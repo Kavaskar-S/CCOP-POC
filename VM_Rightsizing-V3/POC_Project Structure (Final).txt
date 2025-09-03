@@ -1,0 +1,22 @@
+Project Structure (Final)
+
+azure_vm_optimizer/
+│
+├── agent.py                # Orchestrator
+├── main.py                 # CLI runner
+│
+├── azure_vm_manager.py     # Get all VMs
+├── azure_monitor_data.py   # Fetch VM metrics
+├── vm_analyzer.py          # Analyze metrics
+├── recommender.py          # Recommend new size
+├── feedback_handler.py     # User approval
+└── azure_vm_resizer.py     # Resize VM
+
+The workflow will be:
+
+1. Fetch all VMs in your subscription or resource group.
+2. Collect metrics (CPU & Memory).
+3. Analyze metrics for usage patterns.
+4. Recommend a new VM size.
+5. Ask for approval (interactive y/n).
+6. Resize the VM if approved.

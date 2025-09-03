@@ -1,0 +1,16 @@
+VM-V1:
+Each VM with approval.
+
+VM-V2:
+First list of all VMs 
+Then approval on the last.
+
+EC2-V1:
+Each Instance with approval.
+
+EC2-V2:
+List of all Instances with the approval.
+
+EC2-V3:
+First list of all Instances 
+Then approval on the last.
